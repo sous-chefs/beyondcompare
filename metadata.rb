@@ -6,6 +6,6 @@ description       'Provides beyondcompare_package and beyondcompare_git_config r
 source_url        'https://github.com/sous-chefs/beyondcompare'
 issues_url        'https://github.com/sous-chefs/beyondcompare/issues'
 chef_version      '>= 15.3'
-version           '2.1.0'
+version           '3.0.0'
 
 supports 'windows'
