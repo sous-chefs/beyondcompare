@@ -19,4 +19,3 @@ jobs:
       pull-requests: write
       statuses: write
       issues: write
-    secrets: inherit
